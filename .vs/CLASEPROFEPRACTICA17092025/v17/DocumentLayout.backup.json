@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\smn5\\CLASEPROFEPRACTICA17092025\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7DED170A-4D70-4101-9EB3-DF89B5D7A9EC}|CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025.csproj|c:\\users\\upn\\desktop\\smn5\\claseprofepractica17092025\\claseprofepractica17092025\\pila.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DED170A-4D70-4101-9EB3-DF89B5D7A9EC}|CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025.csproj|solutionrelative:claseprofepractica17092025\\pila.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DED170A-4D70-4101-9EB3-DF89B5D7A9EC}|CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025.csproj|c:\\users\\upn\\desktop\\smn5\\claseprofepractica17092025\\claseprofepractica17092025\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7DED170A-4D70-4101-9EB3-DF89B5D7A9EC}|CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025.csproj|solutionrelative:claseprofepractica17092025\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DED170A-4D70-4101-9EB3-DF89B5D7A9EC}|CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025.csproj|c:\\users\\upn\\desktop\\smn5\\claseprofepractica17092025\\claseprofepractica17092025\\nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DED170A-4D70-4101-9EB3-DF89B5D7A9EC}|CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025.csproj|solutionrelative:claseprofepractica17092025\\nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DED170A-4D70-4101-9EB3-DF89B5D7A9EC}|CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025.csproj|c:\\users\\upn\\desktop\\smn5\\claseprofepractica17092025\\claseprofepractica17092025\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DED170A-4D70-4101-9EB3-DF89B5D7A9EC}|CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025.csproj|solutionrelative:claseprofepractica17092025\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DED170A-4D70-4101-9EB3-DF89B5D7A9EC}|CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025.csproj|c:\\users\\upn\\desktop\\smn5\\claseprofepractica17092025\\claseprofepractica17092025\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DED170A-4D70-4101-9EB3-DF89B5D7A9EC}|CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025.csproj|solutionrelative:claseprofepractica17092025\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Pila.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\smn5\\CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025\\Pila.cs",
+              "RelativeDocumentMoniker": "CLASEPROFEPRACTICA17092025\\Pila.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\smn5\\CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025\\Pila.cs",
+              "RelativeToolTip": "CLASEPROFEPRACTICA17092025\\Pila.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAxwBIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T13:19:28.434Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Nodo.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\smn5\\CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025\\Nodo.cs",
+              "RelativeDocumentMoniker": "CLASEPROFEPRACTICA17092025\\Nodo.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\smn5\\CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025\\Nodo.cs",
+              "RelativeToolTip": "CLASEPROFEPRACTICA17092025\\Nodo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T13:18:29.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\smn5\\CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025\\Form1.cs",
+              "RelativeDocumentMoniker": "CLASEPROFEPRACTICA17092025\\Form1.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\smn5\\CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CLASEPROFEPRACTICA17092025\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T13:07:39.415Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\smn5\\CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025\\Form1.cs",
+              "RelativeDocumentMoniker": "CLASEPROFEPRACTICA17092025\\Form1.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\smn5\\CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025\\Form1.cs",
+              "RelativeToolTip": "CLASEPROFEPRACTICA17092025\\Form1.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAArwBoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T13:15:52.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\smn5\\CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "CLASEPROFEPRACTICA17092025\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\smn5\\CLASEPROFEPRACTICA17092025\\CLASEPROFEPRACTICA17092025\\Form1.Designer.cs",
+              "RelativeToolTip": "CLASEPROFEPRACTICA17092025\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T13:15:52.493Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
